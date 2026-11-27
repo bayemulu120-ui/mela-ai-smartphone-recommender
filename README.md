@@ -24,3 +24,7 @@ A full-stack smartphone discovery and recommendation web application built with 
 cd Back_end
 pip install fastapi uvicorn
 python -m uvicorn main:app --reload --port 8000
+###2. Start the Frontend Application
+cd Front_end
+npm install
+npm start
